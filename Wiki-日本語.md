@@ -80,7 +80,7 @@ class SamplesController extends Controller {
                           //|----| Post を検索 -> PostHelper
     public $helpers = array('Post'); // app/View/Helper/PostHelper.php
     
-    // 下の行で検索 -> app/View/Layouts/default.ctp
+    // 下の行を検索 -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
     public function index() {
@@ -95,11 +95,11 @@ class SamplesController extends Controller {
         $this->render('index', 'default');
       //|------------| この行を検索 -> app/View/Samples/index.ctp
       
-      // 下の行で検索 -> lib/Cake/Utility/CakeTime.php
+      // 下の行を検索 -> lib/Cake/Utility/CakeTime.php
       $time = new CakeTime();
-      // 下の行で検索 -> CakeTime::timezone()
+      // 下の行を検索 -> CakeTime::timezone()
       $time->timezone();
-      // 下の行で検索 -> CakeTime::timezone()
+      // 下の行を検索 -> CakeTime::timezone()
       CakeTime::timezone();
       
     }
@@ -108,29 +108,29 @@ class SamplesController extends Controller {
 <?php
 //app/View/Samples/index.ctp
 
-// 下の行で検索 -> app/View/Elements/photo.ctp
+// 下の行を検索 -> app/View/Elements/photo.ctp
 $this->element("photo");
 
-// 下の行で検索 -> app/webroot/js/popup.js
+// 下の行を検索 -> app/webroot/js/popup.js
 $this->Html->script("popup");
 
-// 下の行で検索 -> app/webroot/css/font.css
+// 下の行を検索 -> app/webroot/css/font.css
 $this->Html->css("font");
 
-// 下の行で検索 -> 画像が開く app/webroot/img/cake.power.gif (linux 未対応)
+// 下の行を検索 -> 画像が開く app/webroot/img/cake.power.gif (linux 未対応)
 $this->Html->image("cake.power.gif");
 
 ```
 ```css
 /* app/webroot/css/font.css */
 
-/* 下の行で検索 -> 画像が開く app/webroot/img/cake.icon.png (linux 未対応) */
+/* 下の行を検索 -> 画像が開く app/webroot/img/cake.icon.png (linux 未対応) */
 background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ```
 
 ## Open directory
-- ショートカットパネルを開いてファイルを選択できます。
+- パネルを開いてファイルを選択できます。
 
 | Command | Function | Directory |
 | --- | --- | --- |
