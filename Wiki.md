@@ -59,7 +59,7 @@ class SamplesController extends Controller {
 
 ```
 
-## File file
+## Find file
 
 - A command to jump to file for the current word.
 
