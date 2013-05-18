@@ -27,6 +27,7 @@ You can find out file and open easily.
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
 ## Switch Command
+- It changes to a corresponding file. 
 
 | Command | Function |
 | --- | --- |
@@ -62,31 +63,94 @@ class SamplesController extends Controller {
 
 - A command to jump to file for the current word.
 
+| Command | Function |
+| --- | --- |
+| ctrl+shift+c - f | cake_find |
+
 ```php
 <?php
-    //app/Controller/SamplesController.php
-    
-    public $components = array("Auth");
+//app/Controller/SamplesController.php
+class SamplesController extends Controller {
+
                              //|----| : command on Auth -> AuthComponent
+    public $components = array('Auth');
                              
-    public $helpers = array("Post"); // app/View/Helper/PostHelper.php
                           //|----| : command on Post -> PostHelper
+    public $helpers = array('Post'); // app/View/Helper/PostHelper.php
+    
+    // : command with the following line -> app/View/Layouts/default.ctp
+    public $layout = 'default';
 
     public function index() {
         
-        $this->Auth->allow('index');
       //|-----------------| : command on line -> AuthComponent::allow()
+        $this->Auth->allow('index');
         
-        $this->Auth->loginRedirect = null;
       //|-------------------------| : command on line -> AuthComponent::$loginRedirect
+        $this->Auth->loginRedirect = null;
         
+                             //|-------| : command on default -> app/View/Layouts/default.ctp
+        $this->render('index', 'default');
+      //|------------| : command on line -> app/View/Samples/index.ctp
+      
+      // : command with the following line -> lib/Cake/Utility/CakeTime.php
+      $time = new CakeTime();
+      // : command with the following line -> CakeTime::timezone()
+      $time->timezone();
+      // : command with the following line -> CakeTime::timezone()
+      CakeTime::timezone();
+      
     }
 ```
+```php
+<?php
+//app/View/Samples/index.ctp
 
+// : command with the following line -> app/View/Elements/photo.ctp
+$this->element("photo");
+
+// : command with the following line -> app/webroot/js/popup.js
+$this->Html->script("popup");
+
+// : command with the following line -> app/webroot/css/font.css
+$this->Html->css("font");
+
+// : command with the following line -> open "app/webroot/img/cake.power.gif" (linux can't open)
+$this->Html->image("cake.power.gif");
+
+```
+```css
+/* app/webroot/css/font.css */
+
+/* command with the following line -> open "app/webroot/img/cake.icon.png" (linux can't open) */
+background: #003d4c url('../img/cake.icon.png') no-repeat left;
+
+```
+
+## Open directory
 - You can choose file from panel.
 
+| Command | Function | Directory |
+| --- | --- | --- |
+| ctrl+shift+c - ctrl+d | cake_show_directory_list | current directory |
+| ctrl+shift+c - ctrl+c | cake_show_controller_list | controller |
+| ctrl+shift+c - ctrl+m | cake_show_model_list | model |
+| ctrl+shift+c - ctrl+v | cake_show_view_list | view |
+| ctrl+shift+c - ctrl+o | cake_show_component_list | component |
+| ctrl+shift+c - ctrl+b | cake_show_behavior_list | behavior |
+| ctrl+shift+c - ctrl+h | cake_show_helper_list | helper |
+| ctrl+shift+c - ctrl+l | cake_show_lib_list | lib |
+| ctrl+shift+c - L | cake_show_layout_list | layout |
+| ctrl+shift+c - ctrl+s | cake_show_css_list | css |
+| ctrl+shift+c - ctrl+j | cake_show_javascript_list | javascript |
+| ctrl+shift+c - ctrl+e | cake_show_element_list | element |
+| ctrl+shift+c - ctrl+g | cake_show_config_list | config |
+| ctrl+shift+c - ctrl+p | cake_show_plugin_list | plugin |
+| ctrl+shift+c - ctrl+t | cake_show_test_list | test |
 
 
+#### Example
 
+![controller](https://raw.github.com/gold1/SublimeCakePHPFind/master/docs/0001.png)
 
 
