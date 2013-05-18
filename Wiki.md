@@ -7,28 +7,60 @@ You can find out file and open easily.
 - Sublime Text 2.x
 - CakePHP ver.1.3.x or ver.2.x
 
-# Installation
-### OSX
+## Installation
+#### OSX
 
     $ cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages/
     $ git clone git://github.com/gold1/SublimeCakePHPFind.git
 
-### Linux (Ubuntu like distros)
+#### Linux (Ubuntu like distros)
 
     $ cd ~/.config/sublime-text-2/Packages/
     $ git clone git://github.com/gold1/SublimeCakePHPFind.git
 
-### Windows 7:
+#### Windows 7:
 
     Copy the directory to: "C:\Users\<username>\AppData\Roaming\Sublime Text 2\Packages"
 
-### Windows XP:
+#### Windows XP:
 
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
-# Example
+## Switch Command
 
-- A command to jump to class file for the current word.
+| Command | Function |
+| --- | --- |
+| ctrl+shift+c - c | cake_switch_to_controller |
+| ctrl+shift+c - m | cake_switch_to_view |
+| ctrl+shift+c - v | cake_switch_to_model |
+
+#### Example
+```php
+<?php
+//app/Controller/SamplesController.php
+class SamplesController extends Controller {
+
+                       // - 
+    function index() { // | 
+                       // | : command(V) on index -> app/View/Samples/index.ctp
+                       // | 
+    }                  // | 
+                       // - 
+
+    // : command(M) -> app/Model/Sample.php
+
+```
+```php
+<?php
+//app/View/Samples/index.ctp
+
+// : command(C) -> app/Controller/SamplesController.php : function index()
+
+```
+
+## File file
+
+- A command to jump to file for the current word.
 
 ```php
 <?php
