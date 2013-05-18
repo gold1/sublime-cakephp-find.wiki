@@ -155,4 +155,11 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ![controller](https://raw.github.com/gold1/SublimeCakePHPFind/master/docs/0001.png)
 
+## 謝辞
+
+開発にあたり、ソースや動作を参考にさせて頂きました。ありがとうございます。
+
+- [violetyk](https://github.com/violetyk) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2){:target="_blank"}
+- [k1LoW](https://github.com/k1LoW) / [cake.vim](https://github.com/violetyk/cake.vim)
+
 
