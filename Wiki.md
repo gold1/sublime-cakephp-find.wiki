@@ -152,6 +152,7 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 #### Example
 
 - controller directory
+
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
 ## Reference
