@@ -91,9 +91,9 @@ class SamplesController extends Controller {
       //|-------------------------| この行を検索 -> AuthComponent::$loginRedirect
         $this->Auth->loginRedirect = null;
         
-                             //|-------| default を検索 -> app/View/Layouts/default.ctp
+        // 下の行を検索 -> app/View/Samples/index.ctp
         $this->render('index', 'default');
-      //|------------| この行を検索 -> app/View/Samples/index.ctp
+                             //|-------| default を検索 -> app/View/Layouts/default.ctp
       
       // 下の行を検索 -> lib/Cake/Utility/CakeTime.php
       $time = new CakeTime();
@@ -152,6 +152,8 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 
 #### Example
+
+- controller directory
 
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
