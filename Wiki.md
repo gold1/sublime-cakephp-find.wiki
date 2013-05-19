@@ -32,8 +32,8 @@ You can find out file and open easily.
 | Command | Function |
 | --- | --- |
 | ctrl+shift+c - c | cake_switch_to_controller |
-| ctrl+shift+c - m | cake_switch_to_view |
-| ctrl+shift+c - v | cake_switch_to_model |
+| ctrl+shift+c - v | cake_switch_to_view |
+| ctrl+shift+c - m | cake_switch_to_model |
 
 #### Example
 ```php
