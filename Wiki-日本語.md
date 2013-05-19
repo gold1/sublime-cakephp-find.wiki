@@ -1,4 +1,4 @@
-SublimeCakePHPFind
+sublime-cakephp-find
 ==================
 CakePHPのファイル移動が楽になるプラグインです。
 
@@ -13,12 +13,12 @@ CakePHPのファイル移動が楽になるプラグインです。
 #### OSX
 
     $ cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages/
-    $ git clone git://github.com/gold1/SublimeCakePHPFind.git
+    $ git clone git://github.com/gold1/sublime-cakephp-find.git
 
 #### Linux (Ubuntu like distros)
 
     $ cd ~/.config/sublime-text-2/Packages/
-    $ git clone git://github.com/gold1/SublimeCakePHPFind.git
+    $ git clone git://github.com/gold1/sublime-cakephp-find.git
 
 #### Windows 7:
 
@@ -142,7 +142,7 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 | ctrl+shift+c - ctrl+b | cake_show_behavior_list | behavior |
 | ctrl+shift+c - ctrl+h | cake_show_helper_list | helper |
 | ctrl+shift+c - ctrl+l | cake_show_lib_list | lib |
-| ctrl+shift+c - L | cake_show_layout_list | layout |
+| ctrl+shift+c - ctrl+y | cake_show_layout_list | layout |
 | ctrl+shift+c - ctrl+s | cake_show_css_list | css |
 | ctrl+shift+c - ctrl+j | cake_show_javascript_list | javascript |
 | ctrl+shift+c - ctrl+e | cake_show_element_list | element |
@@ -153,7 +153,7 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 #### Example
 
-![controller](https://raw.github.com/gold1/SublimeCakePHPFind/master/docs/0001.png)
+![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
 ## 謝辞
 
