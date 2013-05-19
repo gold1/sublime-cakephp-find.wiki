@@ -74,32 +74,32 @@ class SamplesController extends Controller {
 //app/Controller/SamplesController.php
 class SamplesController extends Controller {
 
-                             //|----| Auth を検索 -> AuthComponent
+                             //|----| Auth でコマンド -> AuthComponent
     public $components = array('Auth');
                              
-                          //|----| Post を検索 -> PostHelper
+                          //|----| Post でコマンド -> PostHelper
     public $helpers = array('Post'); // app/View/Helper/PostHelper.php
     
-    // 下の行を検索 -> app/View/Layouts/default.ctp
+    // 下の行でコマンド -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
     public function index() {
         
-      //|-----------------| この行を検索 -> AuthComponent::allow()
+      //|-----------------| この行でコマンド -> AuthComponent::allow()
         $this->Auth->allow('index');
         
-      //|-------------------------| この行を検索 -> AuthComponent::$loginRedirect
+      //|-------------------------| この行でコマンド -> AuthComponent::$loginRedirect
         $this->Auth->loginRedirect = null;
         
-        // 下の行を検索 -> app/View/Samples/index.ctp
+        // 下の行でコマンド -> app/View/Samples/index.ctp
         $this->render('index', 'default');
-                             //|-------| default を検索 -> app/View/Layouts/default.ctp
+                             //|-------| default でコマンド -> app/View/Layouts/default.ctp
       
-      // 下の行を検索 -> lib/Cake/Utility/CakeTime.php
+      // 下の行でコマンド -> lib/Cake/Utility/CakeTime.php
       $time = new CakeTime();
-      // 下の行を検索 -> CakeTime::timezone()
+      // 下の行でコマンド -> CakeTime::timezone()
       $time->timezone();
-      // 下の行を検索 -> CakeTime::timezone()
+      // 下の行でコマンド -> CakeTime::timezone()
       CakeTime::timezone();
       
     }
@@ -108,23 +108,23 @@ class SamplesController extends Controller {
 <?php
 //app/View/Samples/index.ctp
 
-// 下の行を検索 -> app/View/Elements/photo.ctp
+// 下の行でコマンド -> app/View/Elements/photo.ctp
 $this->element("photo");
 
-// 下の行を検索 -> app/webroot/js/popup.js
+// 下の行でコマンド -> app/webroot/js/popup.js
 $this->Html->script("popup");
 
-// 下の行を検索 -> app/webroot/css/font.css
+// 下の行でコマンド -> app/webroot/css/font.css
 $this->Html->css("font");
 
-// 下の行を検索 -> 画像が開く app/webroot/img/cake.power.gif (linux 未対応)
+// 下の行でコマンド -> 画像が開く app/webroot/img/cake.power.gif (linux 未対応)
 $this->Html->image("cake.power.gif");
 
 ```
 ```css
 /* app/webroot/css/font.css */
 
-/* 下の行を検索 -> 画像が開く app/webroot/img/cake.icon.png (linux 未対応) */
+/* 下の行でコマンド -> 画像が開く app/webroot/img/cake.icon.png (linux 未対応) */
 background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ```
