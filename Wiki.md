@@ -43,7 +43,7 @@ class SamplesController extends Controller {
 
                        // - 
     function index() { // | 
-                       // | : command(V) on index -> app/View/Samples/index.ctp
+                       // | : command(V) -> app/View/Samples/index.ctp
                        // | 
     }                  // | 
                        // - 
@@ -89,9 +89,9 @@ class SamplesController extends Controller {
       //|-------------------------| : command on line -> AuthComponent::$loginRedirect
         $this->Auth->loginRedirect = null;
         
-                             //|-------| : command on default -> app/View/Layouts/default.ctp
+      // : command with the following line -> app/View/Samples/index.ctp
         $this->render('index', 'default');
-      //|------------| : command on line -> app/View/Samples/index.ctp
+                             //|-------| : command on default -> app/View/Layouts/default.ctp
       
       // : command with the following line -> lib/Cake/Utility/CakeTime.php
       $time = new CakeTime();
@@ -151,6 +151,7 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 #### Example
 
+- controller directory
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
 ## Reference
