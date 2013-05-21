@@ -31,9 +31,9 @@ You can find out file and open easily.
 
 | Command | Function |
 | --- | --- |
-| ctrl+shift+c - c | cake_switch_to_controller |
-| ctrl+shift+c - v | cake_switch_to_view |
-| ctrl+shift+c - m | cake_switch_to_model |
+| `ctrl + shift + c`, `c` | cake_switch_to_controller |
+| `ctrl + shift + c`, `v` | cake_switch_to_view |
+| `ctrl + shift + c`, `m` | cake_switch_to_model |
 
 #### Example
 ```php
@@ -65,7 +65,7 @@ class SamplesController extends Controller {
 
 | Command | Function |
 | --- | --- |
-| ctrl+shift+c - f | cake_find |
+| `ctrl + shift + c`, `f` | cake_find |
 
 ```php
 <?php
@@ -132,21 +132,21 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 | Command | Function | Directory |
 | --- | --- | --- |
-| ctrl+shift+c - ctrl+d | cake_show_directory_list | current directory |
-| ctrl+shift+c - ctrl+c | cake_show_controller_list | controller |
-| ctrl+shift+c - ctrl+m | cake_show_model_list | model |
-| ctrl+shift+c - ctrl+v | cake_show_view_list | view |
-| ctrl+shift+c - ctrl+o | cake_show_component_list | component |
-| ctrl+shift+c - ctrl+b | cake_show_behavior_list | behavior |
-| ctrl+shift+c - ctrl+h | cake_show_helper_list | helper |
-| ctrl+shift+c - ctrl+l | cake_show_lib_list | lib |
-| ctrl+shift+c - ctrl+y | cake_show_layout_list | layout |
-| ctrl+shift+c - ctrl+s | cake_show_css_list | css |
-| ctrl+shift+c - ctrl+j | cake_show_javascript_list | javascript |
-| ctrl+shift+c - ctrl+e | cake_show_element_list | element |
-| ctrl+shift+c - ctrl+g | cake_show_config_list | config |
-| ctrl+shift+c - ctrl+p | cake_show_plugin_list | plugin |
-| ctrl+shift+c - ctrl+t | cake_show_test_list | test |
+| `ctrl + shift + c`, `ctrl + d` | cake_show_directory_list | current directory |
+| `ctrl + shift + c`, `ctrl + c` | cake_show_controller_list | controller |
+| `ctrl + shift + c`, `ctrl + m` | cake_show_model_list | model |
+| `ctrl + shift + c`, `ctrl + v` | cake_show_view_list | view |
+| `ctrl + shift + c`, `ctrl + o` | cake_show_component_list | component |
+| `ctrl + shift + c`, `ctrl + b` | cake_show_behavior_list | behavior |
+| `ctrl + shift + c`, `ctrl + h` | cake_show_helper_list | helper |
+| `ctrl + shift + c`, `ctrl + l` | cake_show_lib_list | lib |
+| `ctrl + shift + c`, `ctrl + y` | cake_show_layout_list | layout |
+| `ctrl + shift + c`, `ctrl + s` | cake_show_css_list | css |
+| `ctrl + shift + c`, `ctrl + j` | cake_show_javascript_list | javascript |
+| `ctrl + shift + c`, `ctrl + e` | cake_show_element_list | element |
+| `ctrl + shift + c`, `ctrl + g` | cake_show_config_list | config |
+| `ctrl + shift + c`, `ctrl + p` | cake_show_plugin_list | plugin |
+| `ctrl + shift + c`, `ctrl + t` | cake_show_test_list | test |
 
 
 #### Example
