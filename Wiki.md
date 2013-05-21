@@ -34,6 +34,7 @@ You can find out file and open easily.
 | `ctrl + shift + c`, `c` | cake_switch_to_controller |
 | `ctrl + shift + c`, `v` | cake_switch_to_view |
 | `ctrl + shift + c`, `m` | cake_switch_to_model |
+| `ctrl + shift + c`, `t` | cake_switch_to_test |
 
 #### Example
 ```php
@@ -49,6 +50,8 @@ class SamplesController extends Controller {
                        // - 
 
     // : command(M) -> app/Model/Sample.php
+
+    // : command(T) -> app/Test/Case/Controller/SamplesControllerTest.php
 
 ```
 ```php
@@ -81,6 +84,9 @@ class SamplesController extends Controller {
     // : command with the following line -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
+    private function init() {
+    }
+    
     public function index() {
         
       //|-----------------| : command on line -> AuthComponent::allow()
@@ -100,7 +106,12 @@ class SamplesController extends Controller {
       // : command with the following line -> CakeTime::timezone()
       CakeTime::timezone();
       
+      // : command with the following line -> function init()
+      $this->init();
     }
+    
+    
+    
 ```
 ```php
 <?php
