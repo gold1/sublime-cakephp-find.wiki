@@ -36,6 +36,7 @@ CakePHPのファイル移動が楽になるプラグインです。
 | `ctrl + shift + c`, `c` | cake_switch_to_controller |
 | `ctrl + shift + c`, `v` | cake_switch_to_view |
 | `ctrl + shift + c`, `m` | cake_switch_to_model |
+| `ctrl + shift + c`, `t` | cake_switch_to_test |
 
 #### Example
 ```php
@@ -51,6 +52,8 @@ class SamplesController extends Controller {
                        // - 
 
     // ファイルのどこでも command(M) -> app/Model/Sample.php
+
+    // ファイルのどこでも command(T) -> app/Test/Case/Controller/SamplesControllerTest.php
 
 ```
 ```php
@@ -83,6 +86,9 @@ class SamplesController extends Controller {
     // 下の行でコマンド -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
+    private function init() {
+    }
+    
     public function index() {
         
       //|-----------------| この行でコマンド -> AuthComponent::allow()
@@ -102,6 +108,8 @@ class SamplesController extends Controller {
       // 下の行でコマンド -> CakeTime::timezone()
       CakeTime::timezone();
       
+      // 下の行でコマンド -> function init()
+      $this->init();
     }
 ```
 ```php
