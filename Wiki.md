@@ -75,16 +75,15 @@ class SamplesController extends Controller {
 //app/Controller/SamplesController.php
 class SamplesController extends Controller {
 
-                             //|----| : command on Auth -> AuthComponent
-    public $components = array('Auth');
+                             //|----| : command on Post -> PostComponent
+    public $components = array('Post'); // app/Controller/Component/PostComponent.php
                              
-                          //|----| : command on Post -> PostHelper
-    public $helpers = array('Post'); // app/View/Helper/PostHelper.php
-    
     // : command with the following line -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
     private function init() {
+        //|--------| : command on CakeTime -> lib/Cake/Utility/CakeTime.php
+    	// CakeTime
     }
     
     public function index() {
