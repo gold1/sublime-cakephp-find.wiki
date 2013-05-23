@@ -131,7 +131,7 @@ $this->Html->image("cake.power.gif");
 ```css
 /* app/webroot/css/font.css */
 
-/* 下の行でコマンド -> 画像が開く app/webroot/img/cake.icon.png
+/* 下の行でコマンド -> 画像が開く app/webroot/img/cake.icon.png */
 background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ```
