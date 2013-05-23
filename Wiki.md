@@ -88,6 +88,9 @@ class SamplesController extends Controller {
     
     public function index() {
         
+      // : command with the following line -> app/Vendor/flickr/flickr.php
+        App::import('Vendor', 'flickr/flickr');
+        
       //|-----------------| : command on line -> AuthComponent::allow()
         $this->Auth->allow('index');
         
