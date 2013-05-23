@@ -1,13 +1,15 @@
 sublime-cakephp-find
 ==================
-You can find out file and open easily.
+CakePHPのファイル移動が楽になるプラグインです。
 
-## Requirements
+## 動作環境
 
 - Sublime Text 2.x
 - CakePHP ver.1.3.x or ver.2.x
 
-## Installation
+※ ST3 は未確認。
+
+## インストール
 #### OSX
 
     $ cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages/
@@ -27,7 +29,7 @@ You can find out file and open easily.
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
 ## Switch Command
-- It changes to a corresponding file. 
+- 対応するファイルに切り替わります。
 
 | Command | Function |
 | --- | --- |
@@ -44,27 +46,27 @@ class SamplesController extends Controller {
 
                        // - 
     function index() { // | 
-                       // | : command(V) -> app/View/Samples/index.ctp
+                       // | この範囲で command(V) -> app/View/Samples/index.ctp
                        // | 
     }                  // | 
                        // - 
 
-    // : command(M) -> app/Model/Sample.php
+    // ファイルのどこでも command(M) -> app/Model/Sample.php
 
-    // : command(T) -> app/Test/Case/Controller/SamplesControllerTest.php
+    // ファイルのどこでも command(T) -> app/Test/Case/Controller/SamplesControllerTest.php
 
 ```
 ```php
 <?php
 //app/View/Samples/index.ctp
 
-// : command(C) -> app/Controller/SamplesController.php : function index()
+// ファイルのどこでも command(C) -> app/Controller/SamplesController.php : function index()
 
 ```
 
 ## Find file
 
-- A command to jump to file for the current word.
+- マウスのカーソルが指す場所からファイルを推測して開きます。
 
 | Command | Function |
 | --- | --- |
@@ -75,71 +77,68 @@ class SamplesController extends Controller {
 //app/Controller/SamplesController.php
 class SamplesController extends Controller {
 
-                             //|----| : command on Post -> PostComponent
+                             //|----| : Post の上でコマンド -> PostComponent
     public $components = array('Post'); // app/Controller/Component/PostComponent.php
                              
-    // : command with the following line -> app/View/Layouts/default.ctp
+    // 下の行でコマンド -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
     private function init() {
-        //|--------| : command on CakeTime -> lib/Cake/Utility/CakeTime.php
+        //|--------| : CakeTime の上でコマンド -> lib/Cake/Utility/CakeTime.php
     	// CakeTime
     }
     
     public function index() {
         
-        // : command with the following line -> app/Vendor/flickr/flickr.php
+        // 下の行でコマンド -> app/Vendor/flickr/flickr.php
         App::import('Vendor', 'flickr/flickr');
         
-      //|-----------------| : command on line -> AuthComponent::allow()
+      //|-----------------| この行でコマンド -> AuthComponent::allow()
         $this->Auth->allow('index');
         
-      //|-------------------------| : command on line -> AuthComponent::$loginRedirect
+      //|-------------------------| この行でコマンド -> AuthComponent::$loginRedirect
         $this->Auth->loginRedirect = null;
         
-      // : command with the following line -> app/View/Samples/index.ctp
+        // 下の行でコマンド -> app/View/Samples/index.ctp
         $this->render('index', 'default');
       
         $time = new CakeTime();
-        // : command with the following line -> CakeTime::timezone()
+        // 下の行でコマンド -> CakeTime::timezone()
         $time->timezone();
-        // : command with the following line -> CakeTime::timezone()
+        // 下の行でコマンド -> CakeTime::timezone()
         CakeTime::timezone();
       
-        // : command with the following line -> function init()
+        // 下の行でコマンド -> function init()
         $this->init();
     }
-    
-    
-    
 ```
 ```php
 <?php
 //app/View/Samples/index.ctp
 
-// : command with the following line -> app/View/Elements/photo.ctp
+// 下の行でコマンド -> app/View/Elements/photo.ctp
 $this->element("photo");
 
-// : command with the following line -> app/webroot/js/popup.js
+// 下の行でコマンド -> app/webroot/js/popup.js
 $this->Html->script("popup");
 
-// : command with the following line -> app/webroot/css/font.css
+// 下の行でコマンド -> app/webroot/css/font.css
 $this->Html->css("font");
 
-// : command with the following line -> open "app/webroot/img/cake.power.gif"
+// 下の行でコマンド -> 画像が開く app/webroot/img/cake.power.gif
 $this->Html->image("cake.power.gif");
 
 ```
 ```css
 /* app/webroot/css/font.css */
 
-/* command with the following line -> open "app/webroot/img/cake.icon.png" */
+/* 下の行でコマンド -> 画像が開く app/webroot/img/cake.icon.png */
 background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ```
 
 ## Open directory
-- You can choose file from panel.
+- パネルを開いてファイルを選択できます。
 
 | Command | Function | Directory |
 | --- | --- | --- |
@@ -166,9 +165,9 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
-## Reference
+## 謝辞
 
-Reference code, Thank you.
+開発にあたり、ソースや動作を参考にさせて頂きました。ありがとうございます。
 
 - [violetyk](https://github.com/violetyk) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2)
 - [k1LoW](https://github.com/k1LoW) / [cake.vim](https://github.com/violetyk/cake.vim)
