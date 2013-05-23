@@ -126,14 +126,14 @@ $this->Html->script("popup");
 // : command with the following line -> app/webroot/css/font.css
 $this->Html->css("font");
 
-// : command with the following line -> open "app/webroot/img/cake.power.gif" (linux can't open)
+// : command with the following line -> open "app/webroot/img/cake.power.gif"
 $this->Html->image("cake.power.gif");
 
 ```
 ```css
 /* app/webroot/css/font.css */
 
-/* command with the following line -> open "app/webroot/img/cake.icon.png" (linux can't open) */
+/* command with the following line -> open "app/webroot/img/cake.icon.png" */
 background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 ```
