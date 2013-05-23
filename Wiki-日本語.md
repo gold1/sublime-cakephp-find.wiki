@@ -77,16 +77,15 @@ class SamplesController extends Controller {
 //app/Controller/SamplesController.php
 class SamplesController extends Controller {
 
-                             //|----| Auth でコマンド -> AuthComponent
-    public $components = array('Auth');
+                             //|----| : Post の上でコマンド -> PostComponent
+    public $components = array('Post'); // app/Controller/Component/PostComponent.php
                              
-                          //|----| Post でコマンド -> PostHelper
-    public $helpers = array('Post'); // app/View/Helper/PostHelper.php
-    
     // 下の行でコマンド -> app/View/Layouts/default.ctp
     public $layout = 'default';
 
     private function init() {
+        //|--------| : CakeTime の上でコマンド -> lib/Cake/Utility/CakeTime.php
+    	// CakeTime
     }
     
     public function index() {
@@ -99,7 +98,7 @@ class SamplesController extends Controller {
         
         // 下の行でコマンド -> app/View/Samples/index.ctp
         $this->render('index', 'default');
-                             //|-------| default でコマンド -> app/View/Layouts/default.ctp
+                             //|-------| default の上でコマンド -> app/View/Layouts/default.ctp
       
       // 下の行でコマンド -> lib/Cake/Utility/CakeTime.php
       $time = new CakeTime();
