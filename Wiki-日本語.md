@@ -90,6 +90,9 @@ class SamplesController extends Controller {
     
     public function index() {
         
+        // 下の行でコマンド -> app/Vendor/flickr/flickr.php
+        App::import('Vendor', 'flickr/flickr');
+        
       //|-----------------| この行でコマンド -> AuthComponent::allow()
         $this->Auth->allow('index');
         
@@ -99,14 +102,14 @@ class SamplesController extends Controller {
         // 下の行でコマンド -> app/View/Samples/index.ctp
         $this->render('index', 'default');
       
-      $time = new CakeTime();
-      // 下の行でコマンド -> CakeTime::timezone()
-      $time->timezone();
-      // 下の行でコマンド -> CakeTime::timezone()
-      CakeTime::timezone();
+        $time = new CakeTime();
+        // 下の行でコマンド -> CakeTime::timezone()
+        $time->timezone();
+        // 下の行でコマンド -> CakeTime::timezone()
+        CakeTime::timezone();
       
-      // 下の行でコマンド -> function init()
-      $this->init();
+        // 下の行でコマンド -> function init()
+        $this->init();
     }
 ```
 ```php
