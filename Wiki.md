@@ -88,7 +88,7 @@ class SamplesController extends Controller {
     
     public function index() {
         
-      // : command with the following line -> app/Vendor/flickr/flickr.php
+        // : command with the following line -> app/Vendor/flickr/flickr.php
         App::import('Vendor', 'flickr/flickr');
         
       //|-----------------| : command on line -> AuthComponent::allow()
@@ -100,14 +100,14 @@ class SamplesController extends Controller {
       // : command with the following line -> app/View/Samples/index.ctp
         $this->render('index', 'default');
       
-      $time = new CakeTime();
-      // : command with the following line -> CakeTime::timezone()
-      $time->timezone();
-      // : command with the following line -> CakeTime::timezone()
-      CakeTime::timezone();
+        $time = new CakeTime();
+        // : command with the following line -> CakeTime::timezone()
+        $time->timezone();
+        // : command with the following line -> CakeTime::timezone()
+        CakeTime::timezone();
       
-      // : command with the following line -> function init()
-      $this->init();
+        // : command with the following line -> function init()
+        $this->init();
     }
     
     
