@@ -98,9 +98,7 @@ class SamplesController extends Controller {
         
         // 下の行でコマンド -> app/View/Samples/index.ctp
         $this->render('index', 'default');
-                             //|-------| default の上でコマンド -> app/View/Layouts/default.ctp
       
-      // 下の行でコマンド -> lib/Cake/Utility/CakeTime.php
       $time = new CakeTime();
       // 下の行でコマンド -> CakeTime::timezone()
       $time->timezone();
