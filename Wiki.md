@@ -108,6 +108,9 @@ class SamplesController extends Controller {
       
         // : command with the following line -> function init()
         $this->init();
+
+        // : command with the following line -> function index
+        $this->redirect('/Samples/index');
     }
     
     
@@ -128,6 +131,13 @@ $this->Html->css("font");
 
 // : command with the following line -> open "app/webroot/img/cake.power.gif"
 $this->Html->image("cake.power.gif");
+?>
+
+     <!--   |------| : command on notice -> app/webroot/cake.generic.css  -->
+<span class="notice"></span>
+
+ <!--   |------| : command on footer -> app/webroot/cake.generic.css  -->
+<div id="footer"></div>
 
 ```
 ```css
