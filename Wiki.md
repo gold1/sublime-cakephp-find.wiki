@@ -180,7 +180,7 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 
 Reference code, Thank you.
 
-- [violetyk](https://github.com/violetyk) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2)
-- [k1LoW](https://github.com/k1LoW) / [cake.vim](https://github.com/violetyk/cake.vim)
+- [violetyk](https://github.com/violetyk) / [cake.vim](https://github.com/violetyk/cake.vim)
+- [k1LoW](https://github.com/k1LoW) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2)
 
 
