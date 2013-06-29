@@ -4,7 +4,7 @@ You can find out file and open easily.
 
 ## Requirements
 
-- Sublime Text 2.x
+- Sublime Text 2.x, 3.x public beta
 - CakePHP ver.1.3.x or ver.2.x
 
 ## Installation
