@@ -4,7 +4,7 @@ CakePHPのファイル移動が楽になるプラグインです。
 
 ## 動作環境
 
-- Sublime Text 2.x
+- Sublime Text 2.x, 3.x public beta
 - CakePHP ver.1.3.x or ver.2.x
 
 ※ ST3 は未確認。
