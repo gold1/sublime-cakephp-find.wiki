@@ -4,7 +4,7 @@ CakePHPのファイル移動が楽になるプラグインです。
 
 ## 動作環境
 
-- Sublime Text 2.x, 3.x public beta
+- Sublime Text 2.x
 - CakePHP ver.1.3.x or ver.2.x
 
 ## インストール
@@ -29,12 +29,12 @@ CakePHPのファイル移動が楽になるプラグインです。
 ## Switch Command
 - 対応するファイルに切り替わります。
 
-| Command | Function |
-| --- | --- |
-| `ctrl + shift + c`, `c` | cake_switch_to_controller |
-| `ctrl + shift + c`, `v` | cake_switch_to_view |
-| `ctrl + shift + c`, `m` | cake_switch_to_model |
-| `ctrl + shift + c`, `t` | cake_switch_to_test |
+| Command | File | Function |
+| --- | --- | --- |
+| `ctrl + shift + c`, `c` | controller | cake_switch_to_controller |
+| `ctrl + shift + c`, `v` | view | cake_switch_to_view |
+| `ctrl + shift + c`, `m` | model | cake_switch_to_model |
+| `ctrl + shift + c`, `t` | test | cake_switch_to_test |
 
 #### Example
 ```php
@@ -52,15 +52,44 @@ class SamplesController extends Controller {
     // ファイルのどこでも command(M) -> app/Model/Sample.php
 
     // ファイルのどこでも command(T) -> app/Test/Case/Controller/SamplesControllerTest.php
-
+?>
 ```
 ```php
 <?php
 //app/View/Samples/index.ctp
 
 // ファイルのどこでも command(C) -> app/Controller/SamplesController.php : function index()
-
+?>
 ```
+
+## Open directory
+- パネルを開いてファイルを選択できます。
+
+| Command | Directory |Function | 
+| --- | --- | --- |
+| `ctrl + shift + c`, `ctrl + d` | current directory |cake_show_directory_list | 
+| `ctrl + shift + c`, `ctrl + c` | controller |cake_show_controller_list | 
+| `ctrl + shift + c`, `ctrl + m` | model |cake_show_model_list | 
+| `ctrl + shift + c`, `ctrl + v` | view |cake_show_view_list | 
+| `ctrl + shift + c`, `ctrl + o` | component |cake_show_component_list | 
+| `ctrl + shift + c`, `ctrl + b` | behavior |cake_show_behavior_list | 
+| `ctrl + shift + c`, `ctrl + h` | helper |cake_show_helper_list | 
+| `ctrl + shift + c`, `ctrl + l` | lib |cake_show_lib_list | 
+| `ctrl + shift + c`, `ctrl + y` | layout |cake_show_layout_list | 
+| `ctrl + shift + c`, `ctrl + s` | css |cake_show_css_list | 
+| `ctrl + shift + c`, `ctrl + j` | javascript |cake_show_javascript_list | 
+| `ctrl + shift + c`, `ctrl + e` | element |cake_show_element_list | 
+| `ctrl + shift + c`, `ctrl + g` | config |cake_show_config_list | 
+| `ctrl + shift + c`, `ctrl + p` | plugin |cake_show_plugin_list | 
+| `ctrl + shift + c`, `ctrl + t` | test |cake_show_test_list | 
+
+#### Example
+
+- controller directory
+
+![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
+
+
 
 ## Find file
 
@@ -70,108 +99,58 @@ class SamplesController extends Controller {
 | --- | --- |
 | `ctrl + shift + c`, `f` | cake_find |
 
+
+### Example
+
 ```php
 <?php
-//app/Controller/SamplesController.php
-class SamplesController extends Controller {
-
-                             //|----| : Post の上でコマンド -> PostComponent
-    public $components = array('Post'); // app/Controller/Component/PostComponent.php
-                             
-    // 下の行でコマンド -> app/View/Layouts/default.ctp
-    public $layout = 'default';
-
-    private function init() {
-        //|--------| : CakeTime の上でコマンド -> lib/Cake/Utility/CakeTime.php
-    	// CakeTime
-    }
+    //app/Controller/SamplesController.php
     
+    public $components = array("Auth");
+                             //|----| : Auth の上でコマンド -> AuthComponent
+                             
+    public $helpers = array("Post"); // app/View/Helper/PostHelper.php
+                          //|----| : Post の上でコマンド -> PostHelper
+
     public function index() {
         
-        // 下の行でコマンド -> app/Vendor/flickr/flickr.php
-        App::import('Vendor', 'flickr/flickr');
-        
-      //|-----------------| この行でコマンド -> AuthComponent::allow()
+        // 下の行でコマンド -> AuthComponent::allow()
         $this->Auth->allow('index');
         
-      //|-------------------------| この行でコマンド -> AuthComponent::$loginRedirect
+        // 下の行でコマンド -> AuthComponent::$loginRedirect
         $this->Auth->loginRedirect = null;
-        
-        // 下の行でコマンド -> app/View/Samples/index.ctp
-        $this->render('index', 'default');
-      
-        $time = new CakeTime();
-        // 下の行でコマンド -> CakeTime::timezone()
-        $time->timezone();
-        // 下の行でコマンド -> CakeTime::timezone()
-        CakeTime::timezone();
-      
-        // 下の行でコマンド -> function init()
-        $this->init();
-        
-        // 下の行でコマンド ->  function index
-        $this->redirect('/Samples/index');
     }
-```
-```php
-<?php
-//app/View/Samples/index.ctp
-
-// 下の行でコマンド -> app/View/Elements/photo.ctp
-$this->element("photo");
-
-// 下の行でコマンド -> app/webroot/js/popup.js
-$this->Html->script("popup");
-
-// 下の行でコマンド -> app/webroot/css/font.css
-$this->Html->css("font");
-
-// 下の行でコマンド -> 画像が開く app/webroot/img/cake.power.gif
-$this->Html->image("cake.power.gif");
 ?>
-
-     <!--   |------| notice の上でコマンド -> app/webroot/cake.generic.css  -->
-<span class="notice"></span>
-
- <!--   |------| : footer の上でコマンド -> app/webroot/cake.generic.css  -->
-<div id="footer"></div>
-
-```
-```css
-/* app/webroot/css/font.css */
-
-/* 下の行でコマンド -> 画像が開く app/webroot/img/cake.icon.png */
-background: #003d4c url('../img/cake.icon.png') no-repeat left;
-
 ```
 
-## Open directory
-- パネルを開いてファイルを選択できます。
+| Word | File |
+| --- | --- |
+| **Controller** | &nbsp; |
+| public $layout = 'default'; | app/View/Layouts/default.ctp |
+| $this->layout = 'default'; | app/View/Layouts/default.ctp |
+| $this->render('index'); | app/View/Samples/index.ctp |
+| $this->redirect('/Samples/index'); | function index() |
+| **View** | &nbsp; |
+| $this->element("photo"); | app/View/Elements/photo.ctp |
+| $this->Html->script("popup"); | app/webroot/js/popup.js |
+| $this->Html->css("font"); | app/webroot/css/font.css |
+| $this->Html->image("cake.power.gif"); | open "app/webroot/img/cake.power.gif" |
+| &lt;span class="notice"&gt;&lt;/span&gt; | find app/webroot/css/* and open file |
+| &lt;div id="footer"&gt;&lt;/div&gt; | find app/webroot/css/* and open file |
+| **Css** | &nbsp; |
+| background: #003d4c url('../img/cake.icon.png'); | open "app/webroot/img/cake.icon.png" |
+| **Anywhere** | &nbsp; |
+| self::$static_k | public static $static_k = 'k'; |
+| self::CONST_K | const CONST_K = 'K'; |
+| $this->index(); | function index() |
+| App::import('Lib', 'Libr'); | app/Lib/Libr.php |
+| App::uses('TimedBehavior', 'DebugKit.Model/Behavior'); | app/Plugin/DebugKit/Model/Behavior/TimedBehavior.php |
+| $time = new CakeTime(); // It continues below. | lib/Cake/Utility/CakeTime.php |
+| $time->listTimezones(); | lib/Cake/Utility/CakeTime.php : listTimezones |
+| CakeTime::timezone(); | lib/Cake/Utility/CakeTime.php : listTimezones |
+| CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
+|  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
 
-| Command | Function | Directory |
-| --- | --- | --- |
-| `ctrl + shift + c`, `ctrl + d` | cake_show_directory_list | current directory |
-| `ctrl + shift + c`, `ctrl + c` | cake_show_controller_list | controller |
-| `ctrl + shift + c`, `ctrl + m` | cake_show_model_list | model |
-| `ctrl + shift + c`, `ctrl + v` | cake_show_view_list | view |
-| `ctrl + shift + c`, `ctrl + o` | cake_show_component_list | component |
-| `ctrl + shift + c`, `ctrl + b` | cake_show_behavior_list | behavior |
-| `ctrl + shift + c`, `ctrl + h` | cake_show_helper_list | helper |
-| `ctrl + shift + c`, `ctrl + l` | cake_show_lib_list | lib |
-| `ctrl + shift + c`, `ctrl + y` | cake_show_layout_list | layout |
-| `ctrl + shift + c`, `ctrl + s` | cake_show_css_list | css |
-| `ctrl + shift + c`, `ctrl + j` | cake_show_javascript_list | javascript |
-| `ctrl + shift + c`, `ctrl + e` | cake_show_element_list | element |
-| `ctrl + shift + c`, `ctrl + g` | cake_show_config_list | config |
-| `ctrl + shift + c`, `ctrl + p` | cake_show_plugin_list | plugin |
-| `ctrl + shift + c`, `ctrl + t` | cake_show_test_list | test |
-
-
-#### Example
-
-- controller directory
-
-![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
 ## 謝辞
 
