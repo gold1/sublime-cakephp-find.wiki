@@ -4,7 +4,7 @@ You can find out file and open easily.
 
 ## Requirements
 
-- Sublime Text 2.x, 3.x public beta
+- Sublime Text 2.x
 - CakePHP ver.1.3.x or ver.2.x
 
 ## Installation
@@ -61,93 +61,6 @@ class SamplesController extends Controller {
 // : command(C) -> app/Controller/SamplesController.php : function index()
 
 ```
-
-## Find file
-
-- A command to jump to file for the current word.
-
-| Command | Function |
-| --- | --- |
-| `ctrl + shift + c`, `f` | cake_find |
-
-```php
-<?php
-//app/Controller/SamplesController.php
-class SamplesController extends Controller {
-
-                             //|----| : command on Post -> PostComponent
-    public $components = array('Post'); // app/Controller/Component/PostComponent.php
-                             
-    // : command with the following line -> app/View/Layouts/default.ctp
-    public $layout = 'default';
-
-    private function init() {
-        //|--------| : command on CakeTime -> lib/Cake/Utility/CakeTime.php
-    	// CakeTime
-    }
-    
-    public function index() {
-        
-        // : command with the following line -> app/Vendor/flickr/flickr.php
-        App::import('Vendor', 'flickr/flickr');
-        
-      //|-----------------| : command on line -> AuthComponent::allow()
-        $this->Auth->allow('index');
-        
-      //|-------------------------| : command on line -> AuthComponent::$loginRedirect
-        $this->Auth->loginRedirect = null;
-        
-      // : command with the following line -> app/View/Samples/index.ctp
-        $this->render('index', 'default');
-      
-        $time = new CakeTime();
-        // : command with the following line -> CakeTime::timezone()
-        $time->timezone();
-        // : command with the following line -> CakeTime::timezone()
-        CakeTime::timezone();
-      
-        // : command with the following line -> function init()
-        $this->init();
-
-        // : command with the following line -> function index
-        $this->redirect('/Samples/index');
-    }
-    
-    
-    
-```
-```php
-<?php
-//app/View/Samples/index.ctp
-
-// : command with the following line -> app/View/Elements/photo.ctp
-$this->element("photo");
-
-// : command with the following line -> app/webroot/js/popup.js
-$this->Html->script("popup");
-
-// : command with the following line -> app/webroot/css/font.css
-$this->Html->css("font");
-
-// : command with the following line -> open "app/webroot/img/cake.power.gif"
-$this->Html->image("cake.power.gif");
-?>
-
-     <!--   |------| : command on notice -> app/webroot/cake.generic.css  -->
-<span class="notice"></span>
-
- <!--   |------| : command on footer -> app/webroot/cake.generic.css  -->
-<div id="footer"></div>
-
-```
-```css
-/* app/webroot/css/font.css */
-
-/* command with the following line -> open "app/webroot/img/cake.icon.png" */
-background: #003d4c url('../img/cake.icon.png') no-repeat left;
-
-```
-
 ## Open directory
 - You can choose file from panel.
 
@@ -175,6 +88,67 @@ background: #003d4c url('../img/cake.icon.png') no-repeat left;
 - controller directory
 
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
+
+
+
+## Find file
+
+- A command to jump to file for the current word.
+
+| Command | Function |
+| --- | --- |
+| `ctrl + shift + c`, `f` | cake_find |
+
+### Example
+
+```php
+<?php
+    //app/Controller/SamplesController.php
+    
+    public $components = array("Auth");
+                             //|----| : command on Auth -> AuthComponent
+                             
+    public $helpers = array("Post"); // app/View/Helper/PostHelper.php
+                          //|----| : command on Post -> PostHelper
+
+    public function index() {
+        
+        // : command with the following line -> AuthComponent::allow()
+        $this->Auth->allow('index');
+        
+        // : command with the following line -> AuthComponent::$loginRedirect
+        $this->Auth->loginRedirect = null;
+    }
+```
+
+| Word | File |
+| --- | --- |
+| **Controller** | &nbsp; |
+| public $layout = 'default'; | app/View/Layouts/default.ctp |
+| $this->layout = 'default'; | app/View/Layouts/default.ctp |
+| $this->render('index'); | app/View/Samples/index.ctp |
+| $this->redirect('/Samples/index'); | function index() |
+| **View** | &nbsp; |
+| $this->element("photo"); | app/View/Elements/photo.ctp |
+| $this->Html->script("popup"); | app/webroot/js/popup.js |
+| $this->Html->css("font"); | app/webroot/css/font.css |
+| $this->Html->image("cake.power.gif"); | open "app/webroot/img/cake.power.gif" |
+| &lt;span class="notice"&gt;&lt;/span&gt; | find app/webroot/css/* and open file |
+| &lt;div id="footer"&gt;&lt;/div&gt; | find app/webroot/css/* and open file |
+| **Css** | &nbsp; |
+| background: #003d4c url('../img/cake.icon.png'); | open "app/webroot/img/cake.icon.png" |
+| **Anywhere** | &nbsp; |
+| self::$static_k | public static $static_k = 'k'; |
+| self::CONST_K | const CONST_K = 'K'; |
+| $this->index(); | function index() |
+| App::import('Lib', 'Libr'); | app/Lib/Libr.php |
+| App::uses('TimedBehavior', 'DebugKit.Model/Behavior'); | app/Plugin/DebugKit/Model/Behavior/TimedBehavior.php |
+| $time = new CakeTime(); // It continues below. | lib/Cake/Utility/CakeTime.php |
+| $time->listTimezones(); | lib/Cake/Utility/CakeTime.php : listTimezones |
+| CakeTime::timezone(); | lib/Cake/Utility/CakeTime.php : listTimezones |
+| CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
+|  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
+
 
 ## Reference
 
