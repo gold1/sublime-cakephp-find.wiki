@@ -139,7 +139,7 @@ class SamplesController extends Controller {
 | &lt;div id="footer"&gt;&lt;/div&gt; | find app/webroot/css/* and open file |
 | **Css** | &nbsp; |
 | background: #003d4c url('../img/cake.icon.png'); | open "app/webroot/img/cake.icon.png" |
-| **Anywhere** | &nbsp; |
+| **どこでも** | &nbsp; |
 | self::$static_k | public static $static_k = 'k'; |
 | self::CONST_K | const CONST_K = 'K'; |
 | $this->index(); | function index() |
