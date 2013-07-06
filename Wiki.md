@@ -61,6 +61,7 @@ class SamplesController extends Controller {
 // : command(C) -> app/Controller/SamplesController.php : function index()
 ?>
 ```
+
 ## Open directory
 - You can choose file from panel.
 
@@ -74,9 +75,10 @@ class SamplesController extends Controller {
 | `ctrl + shift + c`, `ctrl + b` | behavior |cake_show_behavior_list | 
 | `ctrl + shift + c`, `ctrl + h` | helper |cake_show_helper_list | 
 | `ctrl + shift + c`, `ctrl + l` | lib |cake_show_lib_list | 
-| `ctrl + shift + c`, `ctrl + s` | css |cake_show_css_list | 
 | `ctrl + shift + c`, `ctrl + shift + l` | layout |cake_show_layout_list | 
 | `ctrl + shift + c`, `ctrl + shift + v` | vendor |cake_show_vendor_list | 
+| `ctrl + shift + c`, `ctrl + s` | css |cake_show_css_list | 
+| `ctrl + shift + c`, `ctrl + j` | javascript |cake_show_javascript_list | 
 | `ctrl + shift + c`, `ctrl + e` | element |cake_show_element_list | 
 | `ctrl + shift + c`, `ctrl + g` | config |cake_show_config_list | 
 | `ctrl + shift + c`, `ctrl + p` | plugin |cake_show_plugin_list | 
@@ -150,17 +152,7 @@ class SamplesController extends Controller {
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
 |  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
 | "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
-| __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po *1)|
-
-*1)  
-If you want to open the file in directory "fra" on `__("Hello!");`, you need to set local code.  
-Write on `/Sublime Text 2/Packages/User/Preferences.sublime-settings`
-```json
-    "sublime_cakephp_find":
-    {
-        "default_local_code": "fra"
-    }
-```
+| __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
 
 
 ## Run Test
@@ -169,14 +161,14 @@ If you want to run test, we recommend you this plug-in.
 - [jwindmuller / SublimeCake](https://github.com/jwindmuller/SublimeCake)
 
 ## License
- BSD License
+
+BSD License
 
 ## Reference
 
 Reference code, Thank you.
 
-- [bermi](https://github.com/bermi) / [Python-Inflector
-](https://github.com/bermi/Python-Inflector)
+- [bermi](https://github.com/bermi) / [Python-Inflector](https://github.com/bermi/Python-Inflector)
 - [violetyk](https://github.com/violetyk) / [cake.vim](https://github.com/violetyk/cake.vim)
 - [k1LoW](https://github.com/k1LoW) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2)
 
