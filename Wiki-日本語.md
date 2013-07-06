@@ -152,6 +152,7 @@ class SamplesController extends Controller {
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
 |  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
 | "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
+| __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
 
 ## テスト実行
 コマンドからテストをしたい人はこちらのプラグインがお勧めです。
