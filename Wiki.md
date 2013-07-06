@@ -153,12 +153,12 @@ class SamplesController extends Controller {
 | __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po *1)|
 
 *1)  
-If default language is not 'eng', you need to set local code.  
+If you want to open the file in directory "fra" on `__("Hello!");`, you need to set local code.  
 Write on `/Sublime Text 2/Packages/User/Preferences.sublime-settings`
 ```json
     "sublime_cakephp_find":
     {
-        "default_local_code": "jpn"
+        "default_local_code": "fra"
     }
 ```
 
