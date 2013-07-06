@@ -151,9 +151,13 @@ class SamplesController extends Controller {
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
 |  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
 
+## テスト実行
+コマンドでテストを実行したい人はこちらのプラグインがお勧めです。
+
+- [jwindmuller / SublimeCake](https://github.com/jwindmuller/SublimeCake)
+
 ## ライセンス
  BSD ライセンス
-
 
 ## 謝辞
 
