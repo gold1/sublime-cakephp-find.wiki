@@ -52,14 +52,14 @@ class SamplesController extends Controller {
     // : command(M) -> app/Model/Sample.php
 
     // : command(T) -> app/Test/Case/Controller/SamplesControllerTest.php
-
+?>
 ```
 ```php
 <?php
 //app/View/Samples/index.ctp
 
 // : command(C) -> app/Controller/SamplesController.php : function index()
-
+?>
 ```
 ## Open directory
 - You can choose file from panel.
@@ -119,6 +119,7 @@ class SamplesController extends Controller {
         // : command with the following line -> AuthComponent::$loginRedirect
         $this->Auth->loginRedirect = null;
     }
+?>
 ```
 
 | Word | File |
@@ -156,5 +157,4 @@ Reference code, Thank you.
 
 - [violetyk](https://github.com/violetyk) / [cake.vim](https://github.com/violetyk/cake.vim)
 - [k1LoW](https://github.com/k1LoW) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2)
-
 
