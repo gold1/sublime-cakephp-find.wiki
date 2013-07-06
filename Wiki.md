@@ -150,6 +150,8 @@ class SamplesController extends Controller {
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
 |  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
 
+## License
+ BSD License
 
 ## Reference
 
