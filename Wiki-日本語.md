@@ -152,18 +152,8 @@ class SamplesController extends Controller {
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
 |  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
 | "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
-| __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po  *1)|
+| __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
 
-*1)  
-「__("Hello!");」で "jpn" ディレクトリの default.po ファイルを開きたい場合、
-下記の設定を追記してください。
-`/Sublime Text 2/Packages/User/Preferences.sublime-settings`
-```json
-    "sublime_cakephp_find":
-    {
-        "default_local_code": "jpn"
-    }
-```
 
 ## テスト実行
 コマンドからテストをしたい人はこちらのプラグインがお勧めです。
