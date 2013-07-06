@@ -151,6 +151,7 @@ class SamplesController extends Controller {
 | CakeTime::timezone(); | lib/Cake/Utility/CakeTime.php : listTimezones |
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
 |  $this->Auth->allow('*'); | lib/Cake/Controller/Component/AuthComponent.php : allow() |
+| "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
 
 ## テスト実行
 コマンドからテストをしたい人はこちらのプラグインがお勧めです。
