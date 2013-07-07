@@ -91,6 +91,12 @@ class SamplesController extends Controller {
 
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
+#### Open folder
+- You can open folder that contains the file.
+
+| Command | Folder |Function | 
+| --- | --- | --- |
+| `ctrl + shift + c`, `s`, `f` | current directory |cake_open_folder | 
 
 
 ## Find file
