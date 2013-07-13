@@ -136,8 +136,7 @@ class SamplesController extends Controller {
 | **Controller** | &nbsp; |
 | public $layout = 'default'; | app/View/Layouts/default.ctp |
 | $this->layout = 'default'; | app/View/Layouts/default.ctp |
-| $this->render('index'); | app/View/Samples/index.ctp |
-| $this->redirect('/Samples/index'); | function index() |
+| $this->redirect('/Samples/index'); | app/View/Samples/index.ctp |
 | **View** | &nbsp; |
 | $this->element("photo"); | app/View/Elements/photo.ctp |
 | $this->Html->script("popup"); | app/webroot/js/popup.js |
