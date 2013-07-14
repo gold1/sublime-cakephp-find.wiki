@@ -3,7 +3,6 @@ sublime-cakephp-find
 CakePHPのファイル移動が楽になるプラグインです。
 
 ## 動作環境
-
 - Sublime Text 2.x
 - CakePHP ver.1.3.x or ver.2.x
 
@@ -26,17 +25,17 @@ CakePHPのファイル移動が楽になるプラグインです。
 
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
-## Switch Command
-- 対応するファイルに切り替わります。
+## ファイル切り替え
+対応するファイルに切り替わります。
 
-| Command | File | Function |
+| コマンド | ファイル | Function |
 | --- | --- | --- |
 | `ctrl + shift + c`, `c` | controller | cake_switch_to_controller |
 | `ctrl + shift + c`, `v` | view | cake_switch_to_view |
 | `ctrl + shift + c`, `m` | model | cake_switch_to_model |
 | `ctrl + shift + c`, `t` | test | cake_switch_to_test |
 
-#### Example
+#### 例
 ```php
 <?php
 //app/Controller/SamplesController.php
@@ -62,12 +61,12 @@ class SamplesController extends Controller {
 ?>
 ```
 
-## Open directory
-- パネルを開いてファイルを選択できます。
+## ディレクトリを開く
+パネルを開いてファイルを選択できます。
 
-| Command | Directory |Function | 
+| コマンド | ディレクトリ | Function | 
 | --- | --- | --- |
-| `ctrl + shift + c`, `ctrl + d` | current directory |cake_show_directory_list | 
+| `ctrl + shift + c`, `ctrl + d` | 現在のディレクトリ |cake_show_directory_list | 
 | `ctrl + shift + c`, `ctrl + c` | controller |cake_show_controller_list | 
 | `ctrl + shift + c`, `ctrl + m` | model |cake_show_model_list | 
 | `ctrl + shift + c`, `ctrl + v` | view |cake_show_view_list | 
@@ -85,30 +84,49 @@ class SamplesController extends Controller {
 | `ctrl + shift + c`, `ctrl + t` | test |cake_show_test_list | 
 | `ctrl + shift + c`, `ctrl + f` | fixture |cake_show_fixture_list | 
 
-#### Example
-
-- controller directory
+#### 例
+Controller のディレクトリ
 
 ![controller](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0001.png)
 
-#### Open folder
-- 現在編集しているファイルのあるフォルダを開きます。
+#### フォルダを開く
+現在編集しているファイルのあるフォルダを開きます。
 
-| Command | Folder |Function | 
+| コマンド | フォルダ |Function | 
 | --- | --- | --- |
-| `ctrl + shift + c`, `s`, `f` | current directory |cake_open_folder | 
+| `ctrl + shift + c`, `s`, `f` | 現在のフォルダ |cake_open_folder | 
 
+## Grep 検索
+- Sublime Text の Grep 検索のラッパーです。
+- tmp フォルダやいくつかの拡張子ファイルを除外してくれます。
 
-## Find file
+| コマンド | Function | 
+| --- | --- |
+| `ctrl + shift + c`, `s`, `g` | cake_grep | 
 
-- マウスのカーソルが指す場所からファイルを推測して開きます。
+#### 例
+![grep](https://raw.github.com/gold1/sublime-cakephp-find/master/docs/0002.png)
 
-| Command | Function |
+"Where" に追記したり、元から記述されている文字列を削除できます。
+
+設定ファイルに記述してください。  
+`/Sublime Text 2/Packages/User/Preferences.sublime-settings`
+```json
+    "sublime_cakephp_find":
+    {
+        "grep_exclude_list": ["*.sh", "*.md"],
+        "grep_include_list": [""]
+    }
+```
+
+## ファイルを探す
+マウスのカーソルが指す場所からファイルを推測して開きます。
+
+| コマンド | Function |
 | --- | --- |
 | `ctrl + shift + c`, `f` | cake_find |
 
-
-### Example
+### 例
 
 ```php
 <?php
@@ -131,7 +149,7 @@ class SamplesController extends Controller {
 ?>
 ```
 
-| Word | File |
+| 文字列 | 対応するファイル |
 | --- | --- |
 | **Controller** | &nbsp; |
 | public $layout = 'default'; | app/View/Layouts/default.ctp |
@@ -163,22 +181,19 @@ class SamplesController extends Controller {
 | "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
 | __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
 
-
 ## テスト実行
 コマンドからテストをしたい人はこちらのプラグインがお勧めです。
 
 - [jwindmuller / SublimeCake](https://github.com/jwindmuller/SublimeCake)
 
 ## ライセンス
- BSD ライセンス
+BSD ライセンス
 
 ## 謝辞
-
 開発にあたり、ソースや動作を参考にさせて頂きました。ありがとうございます。
 
 - [bermi](https://github.com/bermi) / [Python-Inflector
 ](https://github.com/bermi/Python-Inflector)
 - [violetyk](https://github.com/violetyk) / [cake.vim](https://github.com/violetyk/cake.vim)
 - [k1LoW](https://github.com/k1LoW) / [emacs-cake2](https://github.com/k1LoW/emacs-cake2)
-
 
