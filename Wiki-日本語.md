@@ -151,6 +151,8 @@ Controller のディレクトリ
 
 | 文字列 | 対応するファイル |
 | --- | --- |
+| **routes.php** | &nbsp; |
+| array('controller' => 'books', 'action' => 'post') | app/Controller/BooksController.php : post() |
 | **Controller** | &nbsp; |
 | public $layout = 'default'; | app/View/Layouts/default.ctp |
 | $this->layout = 'default'; | app/View/Layouts/default.ctp |
