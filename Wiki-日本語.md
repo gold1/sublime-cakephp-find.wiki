@@ -4,7 +4,17 @@ CakePHPのファイル移動が楽になるプラグインです。
 
 ## 動作環境
 - Sublime Text 2.x
-- CakePHP ver.1.3.x or ver.2.x
+- CakePHP ver.1.3.x or ver.2.x or 3.0-dev(Update: 2013/08/10)
+
+## 募集中
+ボランティアで Mac の動作確認してくださる方を募集しています。  
+View ファイルに下の行を貼り付けて、その上で `ctrl + shift + c`, `f` (cake_find)を実行して画像が開けばＯＫです。  
+```php
+<?= $this->Html->image("cake.icon.png"); ?>
+```
+その他にも何かおかしな点が見つかったらご報告頂けると大変助かります。  
+[プロフィール欄の左側のメールアドレスからご連絡頂けます。](https://github.com/gold1)
+
 
 ## インストール
 #### OSX
@@ -172,7 +182,7 @@ Controller のディレクトリ
 | $this->index(); | function index() |
 | App::import('Lib', 'Libr'); | app/Lib/Libr.php |
 | App::uses('TimedBehavior', 'DebugKit.Model/Behavior'); | app/Plugin/DebugKit/Model/Behavior/TimedBehavior.php |
-| $time = new CakeTime(); // It continues below. | lib/Cake/Utility/CakeTime.php |
+| $time = new CakeTime(); // 下に続く | lib/Cake/Utility/CakeTime.php |
 | $time->listTimezones(); | lib/Cake/Utility/CakeTime.php : listTimezones |
 | CakeTime::timezone(); | lib/Cake/Utility/CakeTime.php : listTimezones |
 | CakeTime::$wordFormat | lib/Cake/Utility/CakeTime.php : $wordFormat |
@@ -183,6 +193,7 @@ Controller のディレクトリ
 | include APP . 'Config' . DS . 'routes.php'; | app/Config/routes.php |
 | "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
 | __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
+| use Cake\Utility\Time; | lib/Cake/Utility/Time.php |
 
 ## テスト実行
 コマンドからテストをしたい人はこちらのプラグインがお勧めです。
