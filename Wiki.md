@@ -167,9 +167,10 @@ A command to jump to file for the current word.
 | **Css** | &nbsp; |
 | background: #003d4c url('../img/cake.icon.png'); | open "app/webroot/img/cake.icon.png" |
 | **Anywhere** | &nbsp; |
-| self::$static_k | public static $static_k = 'k'; |
+| static::$static_k | public static $static_k = 'k'; |
 | self::CONST_K | const CONST_K = 'K'; |
-| $this->index(); | function index() |
+| $this->privateFunc(); | function privateFunc() |
+| $this->log("message"); | lib/Cake/Core/Object.php : log() |
 | App::import('Lib', 'Libr'); | app/Lib/Libr.php |
 | App::uses('TimedBehavior', 'DebugKit.Model/Behavior'); | app/Plugin/DebugKit/Model/Behavior/TimedBehavior.php |
 | $time = new CakeTime(); // It continues below. | lib/Cake/Utility/CakeTime.php |
@@ -183,7 +184,7 @@ A command to jump to file for the current word.
 | include APP . 'Config' . DS . 'routes.php'; | app/Config/routes.php |
 | "Auth" | lib/Cake/Controller/Component/AuthComponent.php |
 | __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
-| use Cake\Utility\Time; | lib/Cake/Utility/Time.php |
+| use Cake\Utility\CakeTime; // namespace | lib/Cake/Utility/CakeTime.php |
 
 ## Run Test
 If you want to run test, we recommend you this plug-in.
