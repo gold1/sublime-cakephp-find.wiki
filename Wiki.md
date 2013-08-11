@@ -170,7 +170,7 @@ A command to jump to file for the current word.
 | App::import('Lib', 'Libr'); | app/Lib/Libr.php |
 | App::uses('TimedBehavior', 'DebugKit.Model/Behavior'); | app/Plugin/DebugKit/Model/Behavior/TimedBehavior.php |
 | use Cake\Utility\CakeTime; // namespace | lib/Cake/Utility/CakeTime.php |
-| include APP . 'Config' . DS . 'routes.php'; | app/Config/routes.php |
+| require or include APP . 'Config' . DS . 'routes.php'; | app/Config/routes.php |
 | $this->privateFunc(); | function privateFunc() |
 | $this->log("message"); | lib/Cake/Core/Object.php : log() |
 | self::CONST_K | const CONST_K = 'K'; |
