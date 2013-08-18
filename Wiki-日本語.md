@@ -43,7 +43,7 @@ View ファイルに下の行を貼り付けて、その上で `ctrl + shift + c
 ```linux
 /home/www/html/cakephp/app/         : app
               /other_cakephp/app/   : app
-         /cakephp/2.3.9/lib/Cake/   : core
+         /cakephp/2.3.9/lib/Cake/   : cake
 ```
 
 `/Sublime Text 2/Packages/User/Preferences.sublime-settings` に記述してください。
@@ -54,11 +54,11 @@ View ファイルに下の行を貼り付けて、その上で `ctrl + shift + c
         [
             {
                 "app": "/home/www/html/cakephp/app/",
-                "core": "/home/www/cakephp/2.3.9/lib/Cake/"
+                "cake": "/home/www/cakephp/2.3.9/lib/Cake/"
             },
             {
                 "app": "/home/www/html/other_cakephp/app/",
-                "core": "/home/www/cakephp/2.3.9/lib/Cake/"
+                "cake": "/home/www/cakephp/2.3.9/lib/Cake/"
             }
         ]
     }
