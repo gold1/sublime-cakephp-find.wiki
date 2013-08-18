@@ -35,6 +35,35 @@ View ファイルに下の行を貼り付けて、その上で `ctrl + shift + c
 
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
+## セットアップ
+もし、"lib/Cake" のディレクトリがデフォルトの位置にない場合は、設定ファイルにパスを記述することで "lib/Cake" の中も検索可能になります。
+
+- サンプル
+
+```linux
+/home/www/html/cakephp/app/         : app
+              /other_cakephp/app/   : app
+         /cakephp/2.3.9/lib/Cake/   : core
+```
+
+`/Sublime Text 2/Packages/User/Preferences.sublime-settings` に記述してください。
+```json
+    "sublime_cakephp_find":
+    {
+        "project_path":
+        [
+            {
+                "app": "/home/www/html/cakephp/app/",
+                "core": "/home/www/cakephp/2.3.9/lib/Cake/"
+            },
+            {
+                "app": "/home/www/html/other_cakephp/app/",
+                "core": "/home/www/cakephp/2.3.9/lib/Cake/"
+            }
+        ]
+    }
+```
+
 ## ファイル切り替え
 対応するファイルに切り替わります。
 
