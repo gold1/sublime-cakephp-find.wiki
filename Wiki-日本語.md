@@ -193,8 +193,12 @@ Controller のディレクトリ
 | $time->listTimezones(); | lib/Cake/Utility/CakeTime.php : listTimezones() |
 | $Email->template('default'); | app/View/Emails/text/default.ctp |
 | 'datasource' => 'Database/Mysql' | lib/Cake/Model/Datasource/Database/Mysql.php |
+| Configure::read('db.default'); | app/Config/*****.php (*1) |
 | $fixtures = array('app.comment'); | app/Test/Fixture/CommentFixture.php |
 | __("Hello!"); | app/Locale/eng/LC_MESSAGES/default.po |
+
+- *1  
+最初に、"app/Config/core.php"、"app/Config/bootstrap.php"、もしくは現在のファイルから `Configure::load("sample")` を検索します。もし、load する対象のファイル "app/Config/sample.php" が見つかったら、その中の "db.default" の値を探します。
 
 ## テスト実行
 コマンドからテストをしたい人はこちらのプラグインがお勧めです。
