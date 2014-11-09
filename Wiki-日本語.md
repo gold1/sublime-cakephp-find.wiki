@@ -6,15 +6,6 @@ CakePHPのファイル移動が楽になるプラグインです。
 - Sublime Text 2.x
 - CakePHP ver.1.3.x or ver.2.x
 
-## 募集中
-ボランティアで Mac の動作確認してくださる方を募集しています。  
-View ファイルに下の行を貼り付けて、その上で `ctrl + shift + c`, `f` (cake_find)を実行して画像が開けばＯＫです。  
-```php
-<?= $this->Html->image("cake.icon.png"); ?>
-```
-その他にも何かおかしな点が見つかったらご報告頂けると大変助かります。  
-[プロフィール欄の左側のメールアドレスからご連絡頂けます。](https://github.com/gold1)
-
 
 ## インストール
 #### OSX
