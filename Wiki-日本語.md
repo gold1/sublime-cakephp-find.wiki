@@ -26,7 +26,24 @@ CakePHPのファイル移動が楽になるプラグインです。
 
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
-## セットアップ
+## セットアップ（Version >= 0.8.64）
+もし、"lib/Cake" のディレクトリがデフォルトの位置にない場合は、設定ファイルにパスを記述することで "lib/Cake" の中も検索可能になります。
+
+- サンプル
+
+```linux
+/home/www/html/cakephp/app/         : app
+/home/www/cakephp/2.3.9/lib/Cake/   : cake
+```
+
+`/home/www/html/cakephp/app/.cake` に記述してください。
+```json
+{
+    "cake":"/home/www/cakephp/2.3.9/lib/Cake/",
+}
+```
+
+## セットアップ（Version <= 0.8.61）
 もし、"lib/Cake" のディレクトリがデフォルトの位置にない場合は、設定ファイルにパスを記述することで "lib/Cake" の中も検索可能になります。
 
 - サンプル
