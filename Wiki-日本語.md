@@ -38,9 +38,11 @@ CakePHPのファイル移動が楽になるプラグインです。
 
 `/home/www/html/cakephp/app/.cake` に記述してください。
 ```json
-{
-    "cake":"/home/www/cakephp/2.3.9/lib/Cake/",
-}
+{"cake":"/home/www/cakephp/2.3.9/lib/Cake/"}
+```
+or
+```json
+{"cake":"../../../cakephp/2.3.9/lib/Cake/"}
 ```
 
 ## セットアップ（Version <= 0.8.61）
