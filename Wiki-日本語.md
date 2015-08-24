@@ -32,13 +32,13 @@ CakePHPのファイル移動が楽になるプラグインです。
 - サンプル
 
 ```linux
-/home/www/html/cakephp/app/         : app
-/home/www/cakephp/2.3.9/lib/Cake/   : cake
+C:\www\html\cakephp\app\         : app
+C:\www\cakephp\2.3.9\lib\Cake\   : cake
 ```
 
-`/home/www/html/cakephp/app/.cake` に記述してください。
+`C:\www\html\cakephp\app\.cake` に記述してください。
 ```json
-{"cake":"/home/www/cakephp/2.3.9/lib/Cake/"}
+{"cake":"C:/www/html/cakephp/2.3.9/lib/Cake/"}
 ```
 or
 ```json
