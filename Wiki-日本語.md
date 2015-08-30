@@ -30,7 +30,7 @@ CakePHPのファイル移動が楽になるプラグインです。
 
 ######  App::build フォルダの追加
 
-App::build() で指定したフォルダを検索対象に含めることができます。
+App::build() で指定したフォルダ（のうち Model, Behavior, Datasource, Controller, Component, Auth, Auth, Helper, Lib, Vendor）を検索対象に含めることができます。
 
 - サンプル
 
