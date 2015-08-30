@@ -27,6 +27,32 @@ CakePHPのファイル移動が楽になるプラグインです。
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
 ## セットアップ（Version >= 0.8.64）
+
+######  App::build フォルダの追加
+
+App::build() で指定したフォルダを検索対象に含めることができます。
+
+- サンプル
+
+```linux
+C:\www\html\cakephp\app\   : app
+C:\www\mylib\cake2\Model\***.php  : app の外にあるモデルクラスのフォルダ
+```
+
+```php
+App::build(array(
+    'Lib' => array('../../../mylib/cake2/Model/'),
+));
+```
+
+`C:\www\html\cakephp\app\.cake` に記述してください。
+```json
+{"build_path":{"libs":"..\/..\/..\/mylib\/cake2\/Model\/"}}
+```
+
+
+######  コアフォルダの移動
+
 もし、"lib/Cake" のディレクトリがデフォルトの位置にない場合は、設定ファイルにパスを記述することで "lib/Cake" の中も検索可能になります。
 
 - サンプル
